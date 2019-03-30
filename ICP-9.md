@@ -4,9 +4,13 @@
  Android application to order pizza or Coffee with the following requirements: 
 The home page has the option to select Pizza or Coffee to be ordered.
 a. Add two options for the toppings.
+
 b. Created two buttons 'ORDER' and 'SUMMARY' buttons beside each other in the pizza home page.
+
 c. When clicked on 'SUMMARY' button, the summary will display new activity in a ListView.
+
 d. When clicked on 'GO TO ORDER' button, the screen will navigate back to order screen.
+
 e. After filling the details, when we click the 'ORDER' button, email with the summary of the order will be displayed.
 
 ### Home page XML
